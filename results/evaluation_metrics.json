@@ -1,0 +1,91 @@
+{
+  "selected_model": "smote_rf_depth14",
+  "refit_seconds": 48.84,
+  "model_size_mb": 2.09,
+  "candidate_validation_results": [
+    {
+      "candidate": "rf_balanced_depth14",
+      "val_pr_auc": 0.790779,
+      "val_f1": 0.815789,
+      "val_precision": 0.849315,
+      "val_recall": 0.78481,
+      "fit_seconds": 15.52
+    },
+    {
+      "candidate": "rf_balanced_subsample_depth18",
+      "val_pr_auc": 0.80743,
+      "val_f1": 0.819444,
+      "val_precision": 0.907692,
+      "val_recall": 0.746835,
+      "fit_seconds": 31.24
+    },
+    {
+      "candidate": "smote_rf_depth14",
+      "val_pr_auc": 0.816346,
+      "val_f1": 0.821192,
+      "val_precision": 0.861111,
+      "val_recall": 0.78481,
+      "fit_seconds": 36.41
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9994382219725431,
+    "precision_fraud": 0.8235294117647058,
+    "recall_fraud": 0.8571428571428571,
+    "f1_fraud": 0.84,
+    "roc_auc": 0.9804282398102742,
+    "pr_auc": 0.8787987557996699,
+    "confusion_matrix": {
+      "true_negatives": 56846,
+      "false_positives": 18,
+      "false_negatives": 14,
+      "true_positives": 84,
+      "matrix": [
+        [
+          56846,
+          18
+        ],
+        [
+          14,
+          84
+        ]
+      ]
+    },
+    "test_support": {
+      "total": 56962,
+      "legitimate_0": 56864,
+      "fraud_1": 98
+    }
+  },
+  "feature_names": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ]
+}

@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Large raw datasets (re-downloaded via src/download_data.py)
+data/*.csv
+!data/sample_transactions.csv
+data/*.parquet
+data/*.arff
+data/*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
